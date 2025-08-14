@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brandmachine eBook – Pagina de Vânzare</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        background-color: #fff;
+        color: #222;
+        padding: 40px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+    h1, h2 {
+        color: #c9a24b;
+    }
+    img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 20px auto;
+    }
+    .cta {
+        text-align: center;
+        margin-top: 40px;
+    }
+    .cta img {
+        max-width: 280px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<h1>Brandmachine eBook – Pagina de Vânzare</h1>
+
+<p><strong>Construiește un brand magnetic în 90 de zile și ajungi la venituri de până la 5.000€/lună – chiar dacă pornești de la zero</strong></p>
+
+<p>Te-ai uitat vreodată la brandurile mari de pe social media și te-ai întrebat: 
+„Cum reușesc să atragă atâția oameni, să vândă constant și să fie peste tot?”</p>
+
+<p>Poate că ți-ai spus:</p>
+<ul>
+<li>„Nu am bugetul lor.”</li>
+<li>„Nu știu să fac marketing așa bine.”</li>
+<li>„Nu am timp să fiu prezent peste tot.”</li>
+</ul>
+
+<p>Și totuși… nu e vorba de buget, timp sau noroc.
+E vorba de o strategie clară și de o identitate de brand puternică.</p>
+
+<h2>Problema reală cu care te confrunți</h2>
+<p>Faptul că postezi zilnic nu înseamnă că ai un brand.
+Faptul că ai un logo frumos nu înseamnă că oamenii te vor reține.
+Faptul că ai un produs bun nu înseamnă că oamenii îl vor cumpăra.</p>
+
+<p>Social media este plină de „zgomot”. În fiecare secundă, apar mii de postări, reclame și mesaje care concurează pentru atenția clientului tău. Dacă brandul tău nu are o identitate clară, vei fi ignorat.</p>
+
+<p>Asta duce la:</p>
+<ul>
+<li>Vânzări instabile.</li>
+<li>Clienți care cumpără o dată și nu mai revin.</li>
+<li>Epuizare mentală din cauza lipsei de rezultate.</li>
+</ul>
+
+<p>Și, mai grav, dacă nu îți construiești un brand acum, peste 1-2 ani va fi de zece ori mai greu. Concurența crește, algoritmii devin mai duri, iar atenția oamenilor tot mai scurtă.</p>
+
+<h2>Vestea bună</h2>
+<p>Am creat Brandmachine eBook exact pentru oameni ca tine – antreprenori și coachi care vor să își construiască un brand strategic, care să atragă clienți în mod constant și să genereze venituri lunare recurente.</p>
+
+<p>Este ghidul pe care mi-aș fi dorit să îl am când am început. În loc să pierd luni sau ani încercând să-mi dau seama „ce funcționează”, am pus aici un sistem testat, care te duce de la zero la brand solid în 90 de zile.</p>
+
+<h2>Ce vei găsi în Brandmachine eBook</h2>
+<ul>
+<li>Introducere – De ce brandingul este cheia succesului pe termen lung și cum să te gândești la brandul tău ca la o mașină de generat clienți.</li>
+<li>Capitolul 1 – Baza brandingului: cum să construiești o ideologie puternică, care atrage oamenii potriviți și îi face să te urmeze.</li>
+<li>Capitolul 2 – Personalitatea brandului: cum să creezi o identitate distinctă și memorabilă.</li>
+<li>Capitolul 3 – Poziționare și diferențiere: cum să te transformi în „prima alegere” pentru clientul tău.</li>
+<li>Capitolul 4 – Avatarul clientului: cum să identifici exact cine este clientul tău ideal și ce își dorește cu adevărat.</li>
+<li>Capitolul 5 – Oferta irezistibilă: cum să creezi oferte care se vând singure și să le promovezi corect.</li>
+<li>Bonus – Mesaj coerent și clar: cum să creezi un mesaj unitar care îi face pe oameni să spună „Vreau asta acum!”.</li>
+</ul>
+
+<h2>Cum îți va transforma acest ebook afacerea și viața</h2>
+<p>După ce vei parcurge și aplica pașii, vei ști:</p>
+<ul>
+<li>Cum să îți creezi un univers de brand care îi face pe oameni să revină mereu la tine.</li>
+<li>Cum să te diferențiezi complet de competiție, astfel încât clienții să nu te mai compare la preț.</li>
+<li>Cum să comunici clar și convingător, fără să te simți „forțat” să vinzi.</li>
+<li>Cum să ai vânzări stabile, fără să depinzi de reclame costisitoare.</li>
+</ul>
+
+<p>Vei trece de la haos la claritate, de la postări la întâmplare la o strategie coerentă și de la lipsă de vânzări la venituri constante.</p>
+
+<h2>Uite aici exemple de oameni care și-au schimbat viața cu Brandmachine</h2>
+<p><strong>Andrei M. – antreprenor în e-commerce</strong><br>
+„Înainte de Brandmachine, mă bazam doar pe reclame plătite și cheltuiam o avere pe ele. După 2 luni de aplicare a strategiei din ebook, am clienți care revin singuri. Am generat 3.200€ lunar doar din vânzări organice.”</p>
+
+<p><strong>Raluca D. – coach în dezvoltare personală</strong><br>
+„Mi-am clarificat mesajul, am creat o ofertă irezistibilă și am început să atrag exact tipul de clienți pe care mi-i doream. Comunitatea mea a crescut cu 1.500 de oameni în 6 săptămâni.”</p>
+
+<p><strong>Mihai T. – freelancer în marketing</strong><br>
+„Nu știam cum să îmi definesc brandul și postam fără strategie. Acum am un brand coerent, poziționat clar, și atrag clienți premium dispuși să plătească prețul pe care îl cer.”</p>
+
+<p><strong>Elena V. – consultant de business</strong><br>
+„Înainte, îmi era greu să îmi explic serviciile. După Brandmachine, am un mesaj clar și o ofertă puternică. În 3 luni mi-am dublat veniturile din creștere organică.”</p>
+
+<!-- Coperta ebook sub testimoniale -->
+<img src="coperta.jpg" alt="Coperta Brandmachine eBook">
+
+<h2>Brandmachine eBook – tot ce ai nevoie pentru a construi un brand magnetic în 90 de zile.</h2>
+<ul>
+<li>Preț normal: 149$</li>
+<li>Preț special de lansare: 49$</li>
+<li>Bonus „Mesajul Coerent și Clar” (valoare 49$) – inclus GRATUIT</li>
+</ul>
+
+<p>Valoare totală: 198$<br>
+Plătești acum: doar 49$</p>
+
+<p><em>Această ofertă este disponibilă doar 72 de ore sau până la atingerea limitei de 200 de exemplare vândute.<br>
+După acest termen, prețul revine la 149$, iar bonusul dispare.</em></p>
+
+<h2>Ce ai de pierdut?</h2>
+<p>Poate acum te gândești: „Oare va funcționa pentru mine?”<br>
+Îți spun sincer – dacă ești dispus să aplici ceea ce citești, va funcționa.<br>
+Dacă însă alegi să nu faci nimic, peste câteva luni vei fi exact în același punct.</p>
+
+<p>Asta nu e doar despre un ebook. Este despre viitorul brandului tău.</p>
+
+<p><strong>Comandă acum și începe transformarea brandului tău</strong><br>
+Primești Brandmachine eBook imediat, în format digital.<br>
+Primești bonusul gratuit.<br>
+Ai acces pe viață la material.</p>
+
+<p>Gândește-te: dacă un brand solid îți aduce chiar și un singur client nou pe lună, investiția de 49$ se amortizează instant.</p>
+
+<!-- Buton cumpărare jos de tot -->
+<div class="cta">
+    <a href="link-cumparare"><img src="buton-cumpara.png" alt="Da, vreau să cumpăr"></a>
+</div>
+
+<p>Click aici pentru a comanda acum Brandmachine eBook – și pornește în următoarele 90 de zile către un brand magnetic și venituri stabile.</p>
+
+</body>
+</html>
